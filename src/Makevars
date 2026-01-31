@@ -1,0 +1,2 @@
+# we use the BLAS linker flages
+PKG_LIBS = $(BLAS_LIBS) $(FLIBS)

@@ -1,0 +1,21 @@
+Package: testdtrmm
+Type: Package
+Title: Test Environment for the BLAS Subroutine DTRMM
+Version: 0.1
+Authors@R: c(
+    person(
+        given ="Tobias",
+        family = "Schoch",
+        email = "tobias.schoch@fhnw.ch",
+        comment = c(ORCID = "0000-0002-1640-3395"),
+        role = c("aut","cre"))
+    )
+Description: Testing third-party implementations of the level-3 BLAS subroutine
+    DTRMM against R's reference implementation on several platforms.
+License: GPL (>= 2)
+URL: https://github.com/tobiasschoch/testdtrmm
+BugReports: https://github.com/tobiasschoch/testdtrmm/issues
+Encoding: UTF-8
+NeedsCompilation: yes
+Depends:
+    R (>= 3.5.0)
